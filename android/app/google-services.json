@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508853302541",
+    "project_id": "englearn-b3fab",
+    "storage_bucket": "englearn-b3fab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508853302541:android:ace5330f070ab9d2776c44",
+        "android_client_info": {
+          "package_name": "com.example.e_learn_english"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuKNQc6HrdRKzOxEakDYE3dzz6-j4AM8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
